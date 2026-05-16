@@ -1,2 +1,3 @@
 This is from feature branch.
 This is second line.
+Added 3rd line
